@@ -6,8 +6,8 @@
 
 Formerly IP Unlocker. Runs on Windows 10/11, macOS 12+ (Apple Silicon and Intel) and Linux x86-64 (beta); interface in English, Chinese and French.
 
-[![Latest release](https://img.shields.io/github/v/release/Paquereauman/cu-bootstrap?label=latest&color=2ea44f)](https://github.com/Paquereauman/cu-bootstrap/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Paquereauman/cu-bootstrap/total?color=blue)](https://github.com/Paquereauman/cu-bootstrap/releases)
+[![Latest release](https://img.shields.io/github/v/release/Paquereauman/panda-unlocker?label=latest&color=2ea44f)](https://github.com/Paquereauman/panda-unlocker/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Paquereauman/panda-unlocker/total?color=blue)](https://github.com/Paquereauman/panda-unlocker/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows)
 ![macOS](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple)
 ![Linux](https://img.shields.io/badge/Linux-x86--64%20beta-FCC624?logo=linux&logoColor=black)
@@ -24,21 +24,21 @@ Always the latest version:
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** | [⬇ IP-Unlocker-Windows.exe](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Windows.exe) |
-| **Mac M1, M2, M3, M4** (Apple Silicon) | [⬇ IP-Unlocker-Mac-AppleSilicon.zip](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Mac-AppleSilicon.zip) |
-| **Mac Intel** | [⬇ IP-Unlocker-Mac-Intel.zip](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Mac-Intel.zip) |
-| **Linux (beta)**: Ubuntu, Debian, Mint | [⬇ IP-Unlocker-Linux.deb](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.deb) |
-| **Linux (beta)**: any distribution | [⬇ IP-Unlocker-Linux.run](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.run) |
+| **Windows 10 / 11** | [⬇ Panda-Unlocker-Windows.exe](https://github.com/Paquereauman/panda-unlocker/releases/latest/download/Panda-Unlocker-Windows.exe) |
+| **Mac M1, M2, M3, M4** (Apple Silicon) | [⬇ Panda-Unlocker-Mac-AppleSilicon.zip](https://github.com/Paquereauman/panda-unlocker/releases/latest/download/Panda-Unlocker-Mac-AppleSilicon.zip) |
+| **Mac Intel** | [⬇ Panda-Unlocker-Mac-Intel.zip](https://github.com/Paquereauman/panda-unlocker/releases/latest/download/Panda-Unlocker-Mac-Intel.zip) |
+| **Linux (beta)**: Ubuntu, Debian, Mint | [⬇ Panda-Unlocker-Linux.deb](https://github.com/Paquereauman/panda-unlocker/releases/latest/download/Panda-Unlocker-Linux.deb) |
+| **Linux (beta)**: any distribution | [⬇ Panda-Unlocker-Linux.run](https://github.com/Paquereauman/panda-unlocker/releases/latest/download/Panda-Unlocker-Linux.run) |
 
 **Which Mac?** Apple menu › About This Mac: "Chip Apple M…" = Apple Silicon, "Processor Intel" = Intel.
 
 **Mac (macOS 15):** unzip, open Terminal, type `bash ` (with a space), drag the file *Installer IP Unlocker.command* into the window and press Enter (no password needed).
 
-**Linux:** double-click the `.deb`, or run `bash IP-Unlocker-Linux.run` (remove: add `--uninstall`). x86-64 only. Beta, not yet tested on real machines: no firewall kill switch, no Claude protection, no Wi-Fi login page detection, no automatic time zone.
+**Linux:** double-click the `.deb`, or run `bash Panda-Unlocker-Linux.run` (remove: add `--uninstall`). x86-64 only. Beta, not yet tested on real machines: no firewall kill switch, no Claude protection, no Wi-Fi login page detection, no automatic time zone.
 
 **Already installed?** Settings › Updates › Check. The app also updates itself automatically.
 
-All versions: [Releases](https://github.com/Paquereauman/cu-bootstrap/releases)
+All versions: [Releases](https://github.com/Paquereauman/panda-unlocker/releases)
 
 ## 🧭 How it works: 2 layers
 
