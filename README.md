@@ -1,6 +1,6 @@
-# IP Unlocker — VPN client for Windows & macOS (Xray / sing-box)
+# IP Unlocker — VPN client for Windows, macOS & Linux (Xray / sing-box)
 
-**IP Unlocker** is a simple, fast **VPN and proxy client for Windows 10/11 and macOS** (Apple Silicon and Intel), built on **Xray-core** and **sing-box**. Paste your server link (**VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS**) or a **Clash subscription**, press *Connect*: the app picks the fastest node, protects the whole computer with a **TUN** adapter and a **kill switch**, and keeps Chinese sites fast by sending them **direct**.
+**IP Unlocker** is a simple, fast **VPN and proxy client for Windows 10/11, macOS** (Apple Silicon and Intel) **and Linux** (x86-64, beta), built on **Xray-core** and **sing-box**. Paste your server link (**VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS**) or a **Clash subscription**, press *Connect*: the app picks the fastest node, protects the whole computer with a **TUN** adapter and a **kill switch**, and keeps Chinese sites fast by sending them **direct**.
 
 Interface in **English, Chinese and French**.
 
@@ -8,6 +8,7 @@ Interface in **English, Chinese and French**.
 [![Downloads](https://img.shields.io/github/downloads/Paquereauman/cu-bootstrap/total?color=blue)](https://github.com/Paquereauman/cu-bootstrap/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows)
 ![macOS](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple)
+![Linux](https://img.shields.io/badge/Linux-x86--64%20beta-FCC624?logo=linux&logoColor=black)
 
 ## ⬇ Download
 
@@ -18,10 +19,14 @@ Always the latest version:
 | **Windows 10 / 11** | [⬇ IP-Unlocker-Windows.exe](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Windows.exe) |
 | **Mac M1, M2, M3, M4** (Apple Silicon) | [⬇ IP-Unlocker-Mac-AppleSilicon.zip](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Mac-AppleSilicon.zip) |
 | **Mac Intel** | [⬇ IP-Unlocker-Mac-Intel.zip](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Mac-Intel.zip) |
+| **Linux (beta)**: Ubuntu, Debian, Mint | [⬇ IP-Unlocker-Linux.deb](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.deb) |
+| **Linux (beta)**: any distribution | [⬇ IP-Unlocker-Linux.run](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.run) |
 
 **Which Mac?**  menu › About This Mac: "Chip Apple M…" = Apple Silicon, "Processor Intel" = Intel.
 
 **Mac (macOS 15):** unzip, open Terminal, type `bash ` (with a space), drag the file *Installer IP Unlocker.command* into the window and press Enter (no password needed).
+
+**Linux:** double-click the `.deb`, or run `bash IP-Unlocker-Linux.run` (remove: add `--uninstall`). x86-64 only. Beta, not yet tested on real machines: no firewall kill switch, no Claude protection, no Wi-Fi login page detection, no automatic time zone.
 
 **Already installed?** Settings › Updates › Check. The app also updates itself automatically.
 
@@ -41,7 +46,7 @@ All versions: [Releases](https://github.com/Paquereauman/cu-bootstrap/releases)
 - **One-click connect** — paste a `vless://`, `vmess://`, `trojan://`, `ss://`, `hysteria2://`, `tuic://` or `anytls://` link, or import a **Clash / Mihomo YAML subscription**.
 - **Fastest node, automatically** — every node is tested in the background; the app switches to a better one at a quiet moment and keeps a **standby node** ready for an instant switch.
 - **Whole-computer VPN (TUN mode)** or **system proxy** mode.
-- **Kill switch** — if no server answers, foreign traffic is blocked so your real IP never leaks.
+- **Kill switch** (Windows, macOS) — if no server answers, foreign traffic is blocked so your real IP never leaks.
 - **Chinese sites go direct (split tunneling)** — Bilibili, Douyin, iQiyi, Tencent Video, WeChat, Taobao, Baidu, DeepSeek, Doubao, Kimi… stay fast and keep their full Chinese catalogues.
 - **Ad & tracker blocking** in every app and browser.
 - **Residential exit proxies** — chain a residential / ISP proxy after the VPN node for a clean exit IP (videos and P2P can skip it to save traffic).
