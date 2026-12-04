@@ -1,6 +1,6 @@
-# IP Unlocker — VPN client for Windows, macOS & Linux (Xray / sing-box)
+# Panda Unlocker — VPN client for Windows, macOS & Linux (Xray / sing-box)
 
-**IP Unlocker** is a simple, fast **VPN and proxy client for Windows 10/11, macOS** (Apple Silicon and Intel) **and Linux** (x86-64, beta), built on **Xray-core** and **sing-box**. Paste your server link (**VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS**) or a **Clash subscription**, press *Connect*: the app picks the fastest node, protects the whole computer with a **TUN** adapter and a **kill switch**, and keeps Chinese sites fast by sending them **direct**.
+**Panda Unlocker** (formerly IP Unlocker) is a simple, fast **VPN and proxy client for Windows 10/11, macOS** (Apple Silicon and Intel) **and Linux** (x86-64, beta), built on **Xray-core** and **sing-box**. Paste your server link (**VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS**) or a **Clash subscription**, press *Connect*: the app picks the fastest node, protects the whole computer with a **TUN** adapter and a **kill switch**, and keeps Chinese sites fast by sending them **direct**.
 
 Interface in **English, Chinese and French**.
 
@@ -34,7 +34,7 @@ All versions: [Releases](https://github.com/Paquereauman/cu-bootstrap/releases)
 
 ## 🧭 How it works: 2 layers
 
-<p align="center"><img src="docs/how-it-works.svg" alt="How IP Unlocker works: TUN router, Chinese sites direct, layer 1 VPN node, layer 2 residential exit" width="775"></p>
+<p align="center"><img src="docs/how-it-works.svg" alt="How Panda Unlocker works: TUN router, Chinese sites direct, layer 1 VPN node, layer 2 residential exit" width="775"></p>
 
 - **Layer 1, the VPN node**, gets you out of the local network: an encrypted, hard-to-detect tunnel (VLESS Reality, Hysteria2…). The app tests every node and always uses the fastest one, with a standby node ready.
 - **Layer 2, the residential exit** (optional): the traffic leaves the VPN node through a residential / ISP proxy, so websites see an ordinary home IP instead of a datacenter IP. This is what keeps accounts such as **Claude** safe: Claude is only allowed through this 2nd IP.
