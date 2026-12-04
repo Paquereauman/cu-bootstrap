@@ -1,14 +1,22 @@
+<p align="center"><img src="docs/logo.png" width="110" alt="Panda Unlocker panda mascot"></p>
+
 # Panda Unlocker — VPN client for Windows, macOS & Linux (Xray / sing-box)
 
-**Panda Unlocker** (formerly IP Unlocker) is a simple, fast **VPN and proxy client for Windows 10/11, macOS** (Apple Silicon and Intel) **and Linux** (x86-64, beta), built on **Xray-core** and **sing-box**. Paste your server link (**VLESS, Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS**) or a **Clash subscription**, press *Connect*: the app picks the fastest node, protects the whole computer with a **TUN** adapter and a **kill switch**, and keeps Chinese sites fast by sending them **direct**.
+**Panda Unlocker** is a fast, native **VPN client** for Windows, macOS and Linux, built on Xray-core and sing-box: paste a **VLESS Reality**, **Hysteria2**, **Trojan** or **Clash** link and connect in one click. It sends the whole computer through a **TUN** adapter with a **kill switch**, keeps **China** sites direct and fast, and can chain a residential exit for a clean IP.
 
-Interface in **English, Chinese and French**.
+Formerly IP Unlocker. Runs on Windows 10/11, macOS 12+ (Apple Silicon and Intel) and Linux x86-64 (beta); interface in English, Chinese and French.
 
 [![Latest release](https://img.shields.io/github/v/release/Paquereauman/cu-bootstrap?label=latest&color=2ea44f)](https://github.com/Paquereauman/cu-bootstrap/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Paquereauman/cu-bootstrap/total?color=blue)](https://github.com/Paquereauman/cu-bootstrap/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows)
 ![macOS](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple)
 ![Linux](https://img.shields.io/badge/Linux-x86--64%20beta-FCC624?logo=linux&logoColor=black)
+
+<p align="center">
+  <img src="docs/screen-connected.png" width="250" alt="Panda Unlocker main screen, connected">
+  <img src="docs/screen-servers.png" width="250" alt="Panda Unlocker server list with latency of each node">
+  <img src="docs/screen-settings.png" width="250" alt="Panda Unlocker settings: direct sites, game mode, time zone">
+</p>
 
 ## ⬇ Download
 
@@ -22,7 +30,7 @@ Always the latest version:
 | **Linux (beta)**: Ubuntu, Debian, Mint | [⬇ IP-Unlocker-Linux.deb](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.deb) |
 | **Linux (beta)**: any distribution | [⬇ IP-Unlocker-Linux.run](https://github.com/Paquereauman/cu-bootstrap/releases/latest/download/IP-Unlocker-Linux.run) |
 
-**Which Mac?**  menu › About This Mac: "Chip Apple M…" = Apple Silicon, "Processor Intel" = Intel.
+**Which Mac?** Apple menu › About This Mac: "Chip Apple M…" = Apple Silicon, "Processor Intel" = Intel.
 
 **Mac (macOS 15):** unzip, open Terminal, type `bash ` (with a space), drag the file *Installer IP Unlocker.command* into the window and press Enter (no password needed).
 
@@ -36,25 +44,33 @@ All versions: [Releases](https://github.com/Paquereauman/cu-bootstrap/releases)
 
 <p align="center"><img src="docs/how-it-works.svg" alt="How Panda Unlocker works: TUN router, Chinese sites direct, layer 1 VPN node, layer 2 residential exit" width="775"></p>
 
-- **Layer 1, the VPN node**, gets you out of the local network: an encrypted, hard-to-detect tunnel (VLESS Reality, Hysteria2…). The app tests every node and always uses the fastest one, with a standby node ready.
-- **Layer 2, the residential exit** (optional): the traffic leaves the VPN node through a residential / ISP proxy, so websites see an ordinary home IP instead of a datacenter IP. This is what keeps accounts such as **Claude** safe: Claude is only allowed through this 2nd IP.
-- **Kill switch:** if layer 1 stops answering, foreign traffic is blocked instead of leaking your real IP.
-- **Direct lane:** Chinese sites never enter the tunnel, so they stay as fast as without a VPN.
+- **Layer 1, the VPN node** — an encrypted, hard-to-detect tunnel (VLESS Reality, Hysteria2…). The app tests every node, uses the fastest one and keeps a standby node ready.
+- **Layer 2, the residential exit** (optional) — traffic leaves the VPN node through a residential / ISP proxy, so websites see an ordinary home IP instead of a datacenter IP. This is what keeps accounts such as **Claude** safe: Claude is only allowed through this 2nd IP.
+- **Kill switch** — if layer 1 stops answering, foreign traffic is blocked instead of leaking your real IP.
+- **Direct lane** — Chinese sites never enter the tunnel, so they stay as fast as without a VPN.
 
 ## ✨ Features
+
+### Connect
 
 - **One-click connect** — paste a `vless://`, `vmess://`, `trojan://`, `ss://`, `hysteria2://`, `tuic://` or `anytls://` link, or import a **Clash / Mihomo YAML subscription**.
 - **Fastest node, automatically** — every node is tested in the background; the app switches to a better one at a quiet moment and keeps a **standby node** ready for an instant switch.
 - **Whole-computer VPN (TUN mode)** or **system proxy** mode.
 - **Kill switch** (Windows, macOS) — if no server answers, foreign traffic is blocked so your real IP never leaks.
-- **Chinese sites go direct (split tunneling)** — Bilibili, Douyin, iQiyi, Tencent Video, WeChat, Taobao, Baidu, DeepSeek, Doubao, Kimi… stay fast and keep their full Chinese catalogues.
-- **Ad & tracker blocking** in every app and browser.
-- **Residential exit proxies** — chain a residential / ISP proxy after the VPN node for a clean exit IP (videos and P2P can skip it to save traffic).
-- **Claude account protection** — Claude only goes through the VPN and a residential exit (2nd IP), and is blocked on servers in a region Anthropic does not serve; ChatGPT, Gemini and Google always go through the VPN too.
-- **Repair browsers** — one click fixes slow Chinese sites in Brave, Chrome and Edge (DNS and browser settings reset, tabs restored).
-- **Privacy hardening** — WebRTC leak protection, WebGL / GPU fingerprint hiding, time zone and browser language matched to the exit country, QUIC blocking.
 - **Game mode** — games skip the VPN; works alongside UU, Leigod and Xunyou accelerators.
 - **Share to phone** — QR code for v2rayNG, Hiddify or Streisand.
+
+### Privacy & China
+
+- **Chinese sites go direct (split tunneling)** — Bilibili, Douyin, iQiyi, Tencent Video, WeChat, Taobao, Baidu, DeepSeek, Doubao, Kimi… stay fast and keep their full Chinese catalogues.
+- **Residential exit proxies** — chain a residential / ISP proxy after the VPN node for a clean exit IP (videos and P2P can skip it to save traffic).
+- **Claude account protection** — Claude only goes through the VPN and a residential exit (2nd IP), and is blocked on servers in a region Anthropic does not serve; ChatGPT, Gemini and Google always go through the VPN too.
+- **Ad & tracker blocking** in every app and browser.
+- **Privacy hardening** — WebRTC leak protection, WebGL / GPU fingerprint hiding, time zone and browser language matched to the exit country, QUIC blocking.
+- **Repair browsers** — one click fixes slow Chinese sites in Brave, Chrome and Edge (DNS and browser settings reset, tabs restored).
+
+### App
+
 - **Automatic updates**, start with the computer, light and native (no Electron).
 
 ## 🔌 Supported protocols
@@ -65,7 +81,7 @@ Engines: [Xray-core](https://github.com/XTLS/Xray-core) and [sing-box](https://g
 
 ## ❓ FAQ
 
-**What do I need?** A VPN server link or a Clash subscription (any provider), or the e-mail and password of the account you were given.
+**What do I need?** A VPN server link or a Clash subscription (any provider), or the login and password of the account you were given.
 
 **Does it work in China?** Yes — it was made for it: Reality / Hysteria2 / fragmenting help connections through, and Chinese sites stay direct and fast.
 
